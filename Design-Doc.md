@@ -5,6 +5,5 @@
 # Goals
 
 # Proposed Solution
-test
 
 # Milestones
