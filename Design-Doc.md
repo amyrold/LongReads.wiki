@@ -10,11 +10,11 @@ There are a couple reasons that this is an exciting development. Firstly, the mo
 # Goals and Non-Goals
 By the end of this semester, we will produce a python pipeline that will analyze the inter- and intra-genomic differences in the 16S region of closely related bacterial strains within the same species.
 
-Goals
+### Goals
 - Have the entire pipeline run in an automated manner
 - Have parameters to allow for running test data
 - Make sure that code functions correctly when downloaded from repo
-Non-goals
+### Non-goals
 - Do not need pipeline to work for multiple species
 # Proposed Solution
 1. Download all long read and hybrid assemblies for the genomes of specified taxa (Escherichia coli). Nanopore and PacBio are typically used for long read sequencing applications. 
@@ -31,6 +31,8 @@ Non-goals
 Make a matrix based on the edit distance. 
 If you have the distance, you can do hierarchical clustering. 
 You can do statistics based on edit distance. 
+
+![Screen Shot 2023-03-23 at 10 33 36 PM](https://user-images.githubusercontent.com/66313537/227417635-9492b9f5-3c55-40e2-a8b2-dd2a2a01eb2b.png)
 
 
 # Milestones
