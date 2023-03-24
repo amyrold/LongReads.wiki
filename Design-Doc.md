@@ -4,7 +4,7 @@ The increased availability of long-read assemblies gives researchers the ability
 There are a couple reasons that this is an exciting development. Firstly, the most common use of the 16S region falls to 16S sequencing. 16S sequencing uses short-read sequences that have either been clustered into Operational Taxonomic Units (OTUs) or through denoising as Amplicon Sequence Variants (ASVs). The primary use case of 16S sequencing results in identifying taxa to the resolution of genus or species (depending on the percent identity of the OTU/ASV). 
 
 # Context
-
+Our project looks to take advantage of this newfound data to compare the dissimilarity of the difference between a 16S region and its alternate alleles within a single genome and then across genomes. This would be intra-variation and inter-variation, respectively. Our goal is to take a variety of 16S regions from different _E. coli_ strains and compare intra-variation and inter-variation using different bioinformatics methods – edit distance matrices, hierarchical clustering, and general biostatistics.
 
 
 
