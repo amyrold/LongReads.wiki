@@ -21,10 +21,9 @@ Goals
 - Make sure that code functions correctly when downloaded from repo
 Non-goals
 - Do not need pipeline to work for multiple species
-
 # Proposed Solution
 1. Download all long read and hybrid assemblies for the genomes of specified taxa (Escherichia coli). Nanopore and PacBio are typically used for long read sequencing applications. 
-    a. Download all [#] E. coli genomes from NCBI’s assembly page.
+    1. Download all [#] E. coli genomes from NCBI’s assembly page.
     b. Write a python script to parse out genomes that were sequenced by Nanopore or PacBio. The output of this script should yield a list of accession numbers.
     c. The corresponding genomes to the accession numbers should be downloaded via NCBI command line tools
 2. BLAST the subset of E. coli genomes against a 16S rRNA database
