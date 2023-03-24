@@ -49,6 +49,20 @@ By the end of this semester, we will produce a python pipeline that will analyze
 
 ### Tools and Dependancies
 
+1. Confirmed Tools and Dependencies
+    1. [Python](https://www.python.org/)
+    1. [BLAST](https://www.ncbi.nlm.nih.gov/books/NBK279690/)
+    1. [NCBI tools](https://www.ncbi.nlm.nih.gov/datasets/docs/v2/download-and-install/)
+    1. [Biopython](https://biopython.org/)
+1. Potential Tools and Dependencies
+    1. [editdistance (python library)](https://pypi.org/project/editdistance/)
+    1. [factoextra](https://cran.r-project.org/web/packages/factoextra/index.html), [cluster](https://cran.r-project.org/web/packages/cluster/index.html) R (libraries)
+    1. [agnes function](https://www.rdocumentation.org/packages/cluster/versions/2.1.4/topics/agnes) (part of cluster package in R)
+
 
 # Milestones
 ![Screen Shot 2023-03-23 at 11 06 07 PM](https://user-images.githubusercontent.com/66313537/227421819-ebcbb29a-8262-48a7-a468-ccb5ffd09395.png)
+
+# References
+Jeong, J., Yun, K., Mun, S. et al. The effect of taxonomic classification by full-length 16S rRNA sequencing with a synthetic long-read technology. Sci Rep 11, 1727 (2021). https://doi.org/10.1038/s41598-020-80826-9
+
