@@ -3,12 +3,7 @@ The increased availability of long-read assemblies gives researchers the ability
 There are a couple reasons that this is an exciting development. Firstly, the most common use of the 16S region falls to 16S sequencing. 16S sequencing uses short-read sequences that have either been clustered into Operational Taxonomic Units (OTUs) or through denoising as Amplicon Sequence Variants (ASVs). The primary use case of 16S sequencing results in identifying taxa to the resolution of genus or species (depending on the percent identity of the OTU/ASV). 
 
 # Context
-What is 16S 
-- specific rRNA subunit 
-- explain the conserved and variable regions
-Intra vs inter: intra is within and inter is between
-Looking at the differences in alleles for 16S in one genome vs across multiple genomes
-Advantages of using long read sequencing in relation to strain level resolution
+
 
 
 
