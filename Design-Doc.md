@@ -40,7 +40,6 @@ By the end of this semester, we will produce a python pipeline that will analyze
     1. Using the R libraries factoextra and cluster and the agnes function, perform hierarchical clustering on the collection of pairwise distance matrices (first, within genomes and second, between genomes)
     1. The clustering method is yet to be determined, but our choices are average, single, complete, centroid, and ward. The method that yields the highest agglomerative coefficient will be used for clustering. 
 
-
 ### Workflow Diagram
 ![Screen Shot 2023-03-23 at 10 33 36 PM](https://user-images.githubusercontent.com/66313537/227417635-9492b9f5-3c55-40e2-a8b2-dd2a2a01eb2b.png)
 
@@ -48,17 +47,21 @@ By the end of this semester, we will produce a python pipeline that will analyze
 ![IMG_2629](https://user-images.githubusercontent.com/66313537/227419304-5e6dee45-6bd6-4c7c-9e93-11e11f022377.png)
 
 ### Tools and Dependancies
-
 1. Confirmed Tools and Dependencies
     1. [Python](https://www.python.org/)
     1. [BLAST](https://www.ncbi.nlm.nih.gov/books/NBK279690/)
     1. [NCBI tools](https://www.ncbi.nlm.nih.gov/datasets/docs/v2/download-and-install/)
     1. [Biopython](https://biopython.org/)
 1. Potential Tools and Dependencies
-    1. [editdistance (python library)](https://pypi.org/project/editdistance/)
-    1. [factoextra](https://cran.r-project.org/web/packages/factoextra/index.html), [cluster](https://cran.r-project.org/web/packages/cluster/index.html) R (libraries)
-    1. [agnes function](https://www.rdocumentation.org/packages/cluster/versions/2.1.4/topics/agnes) (part of cluster package in R)
-
+    1. [Python](https://www.python.org/)	
+        1. [editdistance](https://pypi.org/project/editdistance/)
+        1. [numpy](https://numpy.org/)
+        1. [matplotlib](https://matplotlib.org/)
+        1. [nltk.metrics.distance](https://www.nltk.org/api/nltk.metrics.html)
+        1. [scipi.cluster.hierarchy](https://docs.scipy.org/doc/scipy/reference/cluster.hierarchy.html)
+    1. [R](https://www.r-project.org/)
+        1. [factoextra](https://cran.r-project.org/web/packages/factoextra/index.html), [cluster](https://cran.r-project.org/web/packages/cluster/index.html) R (libraries)
+        1. [agnes function](https://www.rdocumentation.org/packages/cluster/versions/2.1.4/topics/agnes) (part of cluster package in R)
 
 # Milestones
 ![Screen Shot 2023-03-23 at 11 06 07 PM](https://user-images.githubusercontent.com/66313537/227421819-ebcbb29a-8262-48a7-a468-ccb5ffd09395.png)
