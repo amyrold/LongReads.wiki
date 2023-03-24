@@ -1,6 +1,7 @@
 # Overview
-  The increased availability of long-read assemblies gives researchers the ability to identify different copies of the repetitive elements that are found in a genome. This means that we can determine the number of distinct alleles for something like the 16S region of a bacterial genome.
-  There are a couple reasons that this is an exciting development. Firstly, the most common use of the 16S region falls to 16S sequencing. 16S sequencing uses short-read sequences that have either been clustered into Operational Taxonomic Units (OTUs) or through denoising as Amplicon Sequence Variants (ASVs). The primary use case of 16S sequencing results in identifying taxa to the resolution of genus or species (depending on the percent identity of the OTU/ASV). 
+The increased availability of long-read assemblies gives researchers the ability to identify different copies of the repetitive elements that are found in a genome. This means that we can determine the number of distinct alleles for something like the 16S region of a bacterial genome.
+
+There are a couple reasons that this is an exciting development. Firstly, the most common use of the 16S region falls to 16S sequencing. 16S sequencing uses short-read sequences that have either been clustered into Operational Taxonomic Units (OTUs) or through denoising as Amplicon Sequence Variants (ASVs). The primary use case of 16S sequencing results in identifying taxa to the resolution of genus or species (depending on the percent identity of the OTU/ASV). 
 
 # Context
 
