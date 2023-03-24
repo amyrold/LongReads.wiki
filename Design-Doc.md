@@ -31,14 +31,16 @@ By the end of this semester, we will produce a python pipeline that will analyze
     3. Based on the start and stop location for each of these copies, pull out each of the sequences. Start and stop location can be found by specifying “query start” and “query end” parameters in the blastn search. To pull out the sequence, use Biopython’s Seq feature. Add each sequence to a larger fasta file, which will be populated with the 16S rRNA sequences from all genomes.
 3. Intravariation (within 16S rRNA genes of the same genome)
     1. Parse through the multi-fasta file by accession number
-    2. Using only the sequences from the same accession number, make pairwise distance matrices
-    3. From each matrix, you can derive the edit distance. 
-4. Intervariation (between 16S rRNA genes of different genomes)
-    1. Using all of the sequences in the multi-fasta file, make pairwise distance matrices
-    2. From each matrix, you can derive the edit distance
-5. Hierarchical Clustering
-    1. Using the R libraries factoextra and cluster and the agnes function, perform hierarchical clustering on the collection of pairwise distance matrices (first, within genomes and second, between genomes)
+    1. Using only the sequences from the same accession number, you can derive the edit distance for each pair
+    1. Add each edit distance for each pair to a matrix with pairwise comparisons of the sequences
+    1. This matrix represents one genome. Each cell represents the edit distance between two sequences. 
+1. Intervariation (between 16S rRNA genes of different genomes) (4)
+    1. Merge the individual matrices representing one genome into one big 3D matrix
+    1. The z axis represents the different genomes
+1. Hierarchical Clustering (5)
+    1. Using the R libraries factoextra and cluster and the agnes function, perform hierarchical clustering. 
     1. The clustering method is yet to be determined, but our choices are average, single, complete, centroid, and ward. The method that yields the highest agglomerative coefficient will be used for clustering. 
+
 
 ### Workflow Diagram
 ![Screen Shot 2023-03-23 at 10 33 36 PM](https://user-images.githubusercontent.com/66313537/227417635-9492b9f5-3c55-40e2-a8b2-dd2a2a01eb2b.png)
