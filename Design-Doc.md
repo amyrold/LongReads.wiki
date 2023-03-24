@@ -35,8 +35,8 @@ By the end of this semester, we will produce a python pipeline that will analyze
     1. Using all of the sequences in the multi-fasta file, make pairwise distance matrices
     2. From each matrix, you can derive the edit distance
 5. Hierarchical Clustering
-    1. Using the R libraries factoextra and cluster, perform hierarchical clustering on the collection of pairwise distance matrices (within genomes and between genomes)
-    2. The clustering method is yet to be determined, but our choices areThe method that yields the highest agglomerative coefficient.
+    1. Using the R libraries factoextra and cluster and the agnes function, perform hierarchical clustering on the collection of pairwise distance matrices (first, within genomes and second, between genomes)
+    1. The clustering method is yet to be determined, but our choices are average, single, complete, centroid, and ward. The method that yields the highest agglomerative coefficient will be used for clustering. 
 
 
 ### Workflow Diagram
@@ -44,6 +44,8 @@ By the end of this semester, we will produce a python pipeline that will analyze
 
 ### Script Outline
 ![IMG_2629](https://user-images.githubusercontent.com/66313537/227419304-5e6dee45-6bd6-4c7c-9e93-11e11f022377.png)
+
+### Tools and Dependancies
 
 
 # Milestones
