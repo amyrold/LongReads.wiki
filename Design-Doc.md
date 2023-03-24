@@ -24,13 +24,13 @@ Non-goals
 
 # Proposed Solution
 1. Download all long read and hybrid assemblies for the genomes of specified taxa (Escherichia coli). Nanopore and PacBio are typically used for long read sequencing applications. 
-a. Download all [#] E. coli genomes from NCBI’s assembly page.
-b. Write a python script to parse out genomes that were sequenced by Nanopore or PacBio. The output of this script should yield a list of accession numbers.
-c. The corresponding genomes to the accession numbers should be downloaded via NCBI command line tools
+    a. Download all [#] E. coli genomes from NCBI’s assembly page.
+    b. Write a python script to parse out genomes that were sequenced by Nanopore or PacBio. The output of this script should yield a list of accession numbers.
+    c. The corresponding genomes to the accession numbers should be downloaded via NCBI command line tools
 2. BLAST the subset of E. coli genomes against a 16S rRNA database
-a. Using command line BLAST, make a database of 16S rRNA genes. Since the 16S rRNA gene is highly conserved, the database does not have to be highly populated; 3-5 sequences should be sufficient.
-b. Using blastn, blast each of the E. coli genomes against the 16S rRNA database. Within each genome, for each hit to the 16S rRNA database, find the start and stop location of the 16S gene. Note: For E. coli, there are typically 7 copies/alleles of the 16S rRNA gene. 
-c. Based on the start and stop location for each of these copies, pull out each of the sequences. Start and stop location can be found by specifying “query start” and “query end” parameters in the blastn search. To pull out the sequence, use Biopython’s Seq feature. Add each sequence to a larger fasta file, which will be populated with the 16S rRNA sequences from all genomes.
+    a. Using command line BLAST, make a database of 16S rRNA genes. Since the 16S rRNA gene is highly conserved, the database does not have to be highly populated; 3-5 sequences should be sufficient.
+    b. Using blastn, blast each of the E. coli genomes against the 16S rRNA database. Within each genome, for each hit to the 16S rRNA database, find the start and stop location of the 16S gene. Note: For E. coli, there are typically 7 copies/alleles of the 16S rRNA gene. 
+    c. Based on the start and stop location for each of these copies, pull out each of the sequences. Start and stop location can be found by specifying “query start” and “query end” parameters in the blastn search. To pull out the sequence, use Biopython’s Seq feature. Add each sequence to a larger fasta file, which will be populated with the 16S rRNA sequences from all genomes.
 3. Intravariation (within 16S rRNA genes of the same genome)
 4. Intervariation (between 16S rRNA genes of different genomes)
 
