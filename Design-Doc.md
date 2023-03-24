@@ -28,11 +28,16 @@ By the end of this semester, we will produce a python pipeline that will analyze
     2. Using blastn, blast each of the E. coli genomes against the 16S rRNA database. Within each genome, for each hit to the 16S rRNA database, find the start and stop location of the 16S gene. Note: For E. coli, there are typically 7 copies/alleles of the 16S rRNA gene. 
     3. Based on the start and stop location for each of these copies, pull out each of the sequences. Start and stop location can be found by specifying “query start” and “query end” parameters in the blastn search. To pull out the sequence, use Biopython’s Seq feature. Add each sequence to a larger fasta file, which will be populated with the 16S rRNA sequences from all genomes.
 3. Intravariation (within 16S rRNA genes of the same genome)
+    1. Parse through the multi-fasta file by accession number
+    2. Using only the sequences from the same accession number, make pairwise distance matrices
+    3. From each matrix, you can derive the edit distance. 
 4. Intervariation (between 16S rRNA genes of different genomes)
+    1. Using all of the sequences in the multi-fasta file, make pairwise distance matrices
+    2. From each matrix, you can derive the edit distance
+5. Hierarchical Clustering
+    1. Using the R libraries factoextra and cluster, perform hierarchical clustering on the collection of pairwise distance matrices (within genomes and between genomes)
+    2. The clustering method is yet to be determined, but our choices areThe method that yields the highest agglomerative coefficient.
 
-Make a matrix based on the edit distance. 
-If you have the distance, you can do hierarchical clustering. 
-You can do statistics based on edit distance. 
 
 ### Workflow Diagram
 ![Screen Shot 2023-03-23 at 10 33 36 PM](https://user-images.githubusercontent.com/66313537/227417635-9492b9f5-3c55-40e2-a8b2-dd2a2a01eb2b.png)
