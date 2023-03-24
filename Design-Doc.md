@@ -17,6 +17,7 @@ By the end of this semester, we will produce a python pipeline that will analyze
 ### Non-goals
 - Do not need pipeline to work for multiple species
 # Proposed Solution
+### Workflow
 1. Download all long read and hybrid assemblies for the genomes of specified taxa (Escherichia coli). Nanopore and PacBio are typically used for long read sequencing applications. 
     1. Download all [#] E. coli genomes from NCBI’s assembly page.
     2. Write a python script to parse out genomes that were sequenced by Nanopore or PacBio. The output of this script should yield a list of accession numbers.
@@ -32,7 +33,11 @@ Make a matrix based on the edit distance.
 If you have the distance, you can do hierarchical clustering. 
 You can do statistics based on edit distance. 
 
+### Workflow Diagram
 ![Screen Shot 2023-03-23 at 10 33 36 PM](https://user-images.githubusercontent.com/66313537/227417635-9492b9f5-3c55-40e2-a8b2-dd2a2a01eb2b.png)
+
+### Script Outline
+![IMG_2629](https://user-images.githubusercontent.com/66313537/227419304-5e6dee45-6bd6-4c7c-9e93-11e11f022377.png)
 
 
 # Milestones
