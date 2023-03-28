@@ -18,7 +18,8 @@ By the end of this semester, we will produce a python pipeline that will analyze
 - Have parameters to allow for running test data
 - Make sure that code functions correctly when downloaded from repo
 ### Non-goals
-- Do not need pipeline to work for multiple species
+- Pipeline works for any bacterial species. 
+- Use docker to create an stable environment for future use. 
 # Proposed Solution
 ### Workflow
 1. Download all long read and hybrid assemblies for the genomes of specified taxa (Escherichia coli). Nanopore and PacBio are typically used for long read sequencing applications. 
@@ -43,12 +44,14 @@ By the end of this semester, we will produce a python pipeline that will analyze
 
 
 ### Workflow Diagram
-<img width="758" alt="Screen Shot 2023-03-28 at 6 16 35 PM" src="https://user-images.githubusercontent.com/66313537/228387924-1334eb89-f6aa-420f-968d-20081c77ecca.png">
+Here is a rough outline of the major steps we will need to take to create our pipeline. Each step has associated tasks that will be crossed off as they are completed. The arrows between steps indicate the logical flow of information in the pipeline. The step colors are consistent with those used in our script outline.
+<img width="510" alt="Screen Shot 2023-03-28 at 6 20 12 PM" src="https://user-images.githubusercontent.com/66313537/228388299-834b4703-9699-46c9-81d0-1a124f47615d.png">
+
 
 
 ### Script Outline
-<img width="499" alt="Screen Shot 2023-03-28 at 6 16 22 PM" src="https://user-images.githubusercontent.com/66313537/228387904-0f6edd3d-4cd5-4472-bef7-425ee15bc714.png">
-
+Here is our initial script outline. It shows the general folder structure of our repo and how the scripts will interact to carry out the pipeline. 
+<img width="758" alt="Screen Shot 2023-03-28 at 6 16 35 PM" src="https://user-images.githubusercontent.com/66313537/228387924-1334eb89-f6aa-420f-968d-20081c77ecca.png">
 
 
 ### Tools and Dependancies
