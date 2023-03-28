@@ -43,10 +43,12 @@ By the end of this semester, we will produce a python pipeline that will analyze
 
 
 ### Workflow Diagram
-![Screen Shot 2023-03-23 at 10 33 36 PM](https://user-images.githubusercontent.com/66313537/227417635-9492b9f5-3c55-40e2-a8b2-dd2a2a01eb2b.png)
+<img width="505" alt="Screen Shot 2023-03-28 at 2 16 15 PM" src="https://user-images.githubusercontent.com/66313537/228344028-23c62c4f-0e58-41a3-99ca-af1fbdeaeef9.png">
+
 
 ### Script Outline
-![IMG_2629](https://user-images.githubusercontent.com/66313537/227419304-5e6dee45-6bd6-4c7c-9e93-11e11f022377.png)
+<img width="812" alt="Screen Shot 2023-03-28 at 2 13 22 PM" src="https://user-images.githubusercontent.com/66313537/228344001-fa021a76-482e-4399-a40b-e6404df64ad0.png">
+
 
 ### Tools and Dependancies
 1. Confirmed Tools and Dependencies
