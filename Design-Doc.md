@@ -45,12 +45,14 @@ By the end of this semester, we will produce a python pipeline that will analyze
 
 ### Workflow Diagram
 Here is a rough outline of the major steps we will need to take to create our pipeline. Each step has associated tasks that will be crossed off as they are completed. The arrows between steps indicate the logical flow of information in the pipeline. The step colors are consistent with those used in our script outline.
+
 <img width="510" alt="Screen Shot 2023-03-28 at 6 20 12 PM" src="https://user-images.githubusercontent.com/66313537/228388299-834b4703-9699-46c9-81d0-1a124f47615d.png">
 
 
 
 ### Script Outline
 Here is our initial script outline. It shows the general folder structure of our repo and how the scripts will interact to carry out the pipeline. 
+
 <img width="758" alt="Screen Shot 2023-03-28 at 6 16 35 PM" src="https://user-images.githubusercontent.com/66313537/228387924-1334eb89-f6aa-420f-968d-20081c77ecca.png">
 
 
