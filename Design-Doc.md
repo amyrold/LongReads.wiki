@@ -73,7 +73,8 @@ Here is our initial script outline. It shows the general folder structure of our
         1. [agnes function](https://www.rdocumentation.org/packages/cluster/versions/2.1.4/topics/agnes) (part of cluster package in R)
 
 # Milestones
-![Screen Shot 2023-03-23 at 11 06 07 PM](https://user-images.githubusercontent.com/66313537/227421819-ebcbb29a-8262-48a7-a468-ccb5ffd09395.png)
+<img width="768" alt="Screenshot 2023-04-16 at 4 09 02 PM" src="https://user-images.githubusercontent.com/66313537/232342301-4bd37862-f0dd-4cd3-966b-a26232110936.png">
+
 
 # References
 Jeong, J., Yun, K., Mun, S. et al. The effect of taxonomic classification by full-length 16S rRNA sequencing with a synthetic long-read technology. Sci Rep 11, 1727 (2021). https://doi.org/10.1038/s41598-020-80826-9
