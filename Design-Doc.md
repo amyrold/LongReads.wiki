@@ -51,8 +51,9 @@ Here is a rough outline of the major steps we will need to take to create our pi
 
 ### Script Outline
 Here is our initial script outline. It shows the general folder structure of our repo and how the scripts will interact to carry out the pipeline. 
+<img width="922" alt="Screenshot 2023-04-16 at 4 28 51 PM" src="https://user-images.githubusercontent.com/66313537/232343478-82e90227-1d87-4802-8b5a-4574b3cf6c24.png">
 
-<img width="758" alt="Screen Shot 2023-03-28 at 6 16 35 PM" src="https://user-images.githubusercontent.com/66313537/228387924-1334eb89-f6aa-420f-968d-20081c77ecca.png">
+
 
 
 ### Tools and Dependancies
